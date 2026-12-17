@@ -286,17 +286,19 @@ Para mostrar la formación académica se utilizó una tarjeta independiente.
             </div>
 
             <span class="edu-date">
-                En curso
+                En curso · Quinto semestre concluido
             </span>
 
         </div>
 
         <p class="edu-details">
-            Formación en ciencias de la computación, programación, algoritmos,
-            estructuras de datos, bases de datos, sistemas operativos, redes,
-            desarrollo de software y compiladores. Con interés en orientar mi
-            formación profesional hacia Inteligencia Artificial, aprendizaje
-            automático y análisis de datos.
+            Terminé el quinto semestre de Ingeniería en Computación en la UTM.
+            Durante estos semestres he trabajado con programación, estructuras de datos,
+            algoritmos, bases de datos, desarrollo web, ingeniería de software y compiladores,
+            así como diseño digital y arquitectura de computadoras.
+            Me gusta llevar lo que aprendo a proyectos y seguir explorando el desarrollo
+            de software y la inteligencia artificial.
+            En los próximos semestres cursaré materias como sistemas operativos y redes de computadoras.
         </p>
 
     </div>
