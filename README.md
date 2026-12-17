@@ -725,6 +725,14 @@ La última sección contiene los datos principales de contacto.
             </a>
         </div>
 
+        <div class="contact-item">
+            <span>LinkedIn</span>
+            <a href="https://www.linkedin.com/in/raziel-morales-p%C3%A9rez-6b1aa6456/"
+                target="_blank" rel="noopener noreferrer">
+                Raziel Morales Pérez
+            </a>
+        </div>
+
     </address>
 
     <p class="copyright">
