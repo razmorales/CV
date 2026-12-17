@@ -374,141 +374,41 @@ Los badges también tienen un efecto al pasar el cursor:
 
 ## 10. Proyectos destacados
 
-La sección de proyectos muestra algunos trabajos realizados durante mi formación.
+Primero aparecen mis proyectos recientes, con una descripción, mi participación y el enlace al repositorio. Los trabajos anteriores se conservan después.
 
-Cada proyecto utiliza un elemento `<article>`, ya que cada tarjeta puede considerarse un contenido independiente.
+### 1. Red Aprende Internacional
 
-### Proyecto 1: Analizador Léxico
+**Tecnologías:** Python • Streamlit • PostgreSQL • SQLite.
 
-```html
-<article class="project-card">
+En equipo desarrollamos una aplicación para gestionar cursos, inscripciones, pagos simulados, asistencia y constancias.
 
-    <span class="project-number">01</span>
+**Mi participación:** Me encargué del módulo de cursos, coordiné al equipo e integré las aportaciones. También participé en la revisión con la clienta y en la preparación de la entrega.
 
-    <h4>Analizador Léxico</h4>
+[Ver repositorio](https://github.com/razmorales/red-aprende-internacional).
 
-    <p class="project-tech">
-        Python • Autómatas • Git • GitHub
-    </p>
+### 2. Biblioteca: buscador de PDFs con IA
 
-    <p>
-        Desarrollo de un analizador léxico basado en un autómata
-        finito determinista para reconocer tokens, operadores,
-        identificadores, literales y otros elementos de un lenguaje.
-    </p>
+**Tecnologías:** Python • Streamlit • Chroma • Modelos de lenguaje.
 
-</article>
-```
+Un proyecto para hacer preguntas sobre documentos PDF y encontrar información por su significado, con respuestas que citan el archivo y la página.
 
-Este proyecto está relacionado con compiladores y el uso de autómatas finitos deterministas para reconocer elementos de un lenguaje.
+**Mi participación:** Trabajé en la integración de la interfaz, la indexación de documentos y la búsqueda con una base vectorial. Lo uso para explorar cómo conectar modelos de lenguaje con información propia.
 
----
+[Ver repositorio](https://github.com/razmorales/Biblioteca).
 
-### Proyecto 2: Optimización de Algoritmos de Ordenamiento
+### 3. El reto del caballo y la dama
 
-```html
-<article class="project-card">
+**Tecnologías:** JavaScript • Kontra.js • HTML • CSS.
 
-    <span class="project-number">02</span>
+Para Programación Web I hice un juego de seis niveles en un tablero de 5 × 5: hay que recoger estrellas con movimientos de caballo y dama.
 
-    <h4>Optimización de Algoritmos de Ordenamiento</h4>
+**Mi participación:** Implementé las reglas, los niveles y la interacción con el tablero. Agregué una búsqueda en anchura para calcular el mínimo de movimientos y comparar cada solución.
 
-    <p class="project-tech">
-        C • Ensamblador x86-64 • Algoritmos • GitHub
-    </p>
+[Ver repositorio](https://github.com/razmorales/kontra-reto-caballo-dama).
 
-    <p>
-        Comparación de rendimiento entre implementaciones en C y
-        ensamblador de algoritmos de ordenamiento como burbuja,
-        burbuja mejorado y selección, analizando su eficiencia
-        mediante distintas versiones de cada algoritmo.
-    </p>
+Los proyectos 4 a 7 son el analizador léxico, la comparación de algoritmos de ordenamiento, las operaciones matriciales y la aplicación web responsiva.
 
-    <a
-        href="https://github.com/razmorales/assembly-sorting"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="project-link">
-        Ver proyecto en GitHub →
-    </a>
-
-</article>
-```
-
-En este caso también se agregó un enlace al repositorio del proyecto.
-
-```css
-.project-link {
-    display: inline-block;
-    margin-top: 1rem;
-    color: var(--accent-color);
-    font-size: 0.82rem;
-    font-weight: 700;
-    text-decoration: none;
-    transition: var(--transition-smooth);
-}
-
-.project-link:hover {
-    color: var(--accent-hover);
-    transform: translateX(4px);
-}
-```
-
----
-
-### Proyecto 3: Optimización de Operaciones Matriciales
-
-```html
-<article class="project-card">
-
-    <span class="project-number">03</span>
-
-    <h4>Optimización de Operaciones Matriciales</h4>
-
-    <p class="project-tech">
-        C • Ensamblador x86-64 • SIMD • Álgebra Lineal
-    </p>
-
-    <p>
-        Implementación y optimización de operaciones matriciales
-        como transpuesta, multiplicación, determinante e inversa.
-        Se desarrollaron versiones en C y ensamblador utilizando
-        instrucciones vectoriales para comparar tiempos de ejecución,
-        ciclos de procesador y aceleración.
-    </p>
-
-</article>
-```
-
-Este proyecto muestra el uso de programación de bajo nivel y operaciones vectoriales para analizar el rendimiento de distintas implementaciones.
-
----
-
-### Proyecto 4: Aplicación Web Responsiva
-
-```html
-<article class="project-card">
-
-    <span class="project-number">04</span>
-
-    <h4>Aplicación Web Responsiva</h4>
-
-    <p class="project-tech">
-        HTML5 • CSS3 • JavaScript
-    </p>
-
-    <p>
-        Desarrollo de una interfaz web adaptable para computadoras,
-        tabletas y dispositivos móviles utilizando diseño responsivo
-        y organización semántica del contenido.
-    </p>
-
-</article>
-```
-
-Este mismo currículum funciona como ejemplo del uso de HTML5, CSS3, diseño adaptable e interacción básica en una página web.
-
----
+Cada tarjeta utiliza un elemento `<article>` con las clases existentes del CV, para mantener el diseño adaptable y los estilos de impresión.
 
 ## 11. Diseño de las tarjetas de proyectos
 
